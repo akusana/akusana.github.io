@@ -37,7 +37,7 @@ Praca z pacjentami oraz pomaganie im daje mi ogromną radość i satysfakcję, a
 - Badanie pulsu. Zaawansowane techniki diagnostyczne (kurs), SHIFEN – Michał Richter, rok 2023
 - Płaszcz ścięgnisto-mięśniowy – punkty akupunkturowe dla fizjoterapeutów (kurs online), SHIFEN – Michał Richter, rok 2023
 - Energetyka punktów Luo (kurs online), SHIFEN – Michał Richter, rok 2023
-- Dwudniowa Konferencja Grzybowa, TCM Brand, rok 2023
+- Dwudniowa Konferencja Grzybowa – Grzyby witalne w Medycynie Chińskiej, TCM Brand, rok 2023
 - Zimno według Medycyny Chińskiej (webinar), SHIFEN – Michał Richter, rok 2023
 - Kursy online SHIFEN – Michał Richter, rok 2024:
   - Gorąco Wątroby – podejście zindywidualizowane
