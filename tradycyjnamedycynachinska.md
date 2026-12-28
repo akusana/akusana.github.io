@@ -1,30 +1,41 @@
 ---
-layout: list
-title: Tradycyjna medycyna chińska
+layout: page
+title: "Tradycyjna medycyna chińska"
+description: "Na czym polega tradycyjna medycyna chińska: diagnoza z pulsu, języka i wywiadu, metody terapii i dolegliwości, w których może wspierać leczenie."
 ---
 
-Tradycyjna medycyna chińska (TMC) to system medyczny z wielowiekową tradycją. Oficjalne źródła dopatrują się jej początków ok. 2500 – 3000 lat temu. Oparta jest na różnorodnych metodach terapeutycznych, takich jak: akupunktura, dietetyka, bańki chińskie, masaż leczniczy, ćwiczenia fizyczne, moksoterapia. W 2019 roku Międzynarodowa Organizacja Zdrowia (WHO) uznała Medycynę chińską za naukę. Piękno medycyny wschodu polega na tym, iż traktuje ona człowieka jako całość (podejście holistyczne). Według TCM nie rozdziela się ciała, umysłu i ducha. Diagnoza i leczenie odnosi się do wszystkich trzech poziomów życia człowieka. Wszystkie te poziomy są ściśle ze sobą powiązane i wywierają na siebie ogromny wpływ. Niestety medycyna zachodnia patrzy na człowieka wycinkowo i skupia się głównie na leczeniu skutków oraz dzieli człowieka na części. Zapomniano o naukach żyjącego na przełomie V i IV w. p.n.e. greckiego filozofa Hipokratesa, uważanego za ojca medycyny zachodniej, który głosił, iż najważniejsze w leczeniu jest poznawanie pacjenta, a mniej istotne jest poznanie choroby oraz to, że główną siłą leczącą jest sama natura, a lekarz ma jej jedynie pomagać.
+<div class="float round">{% include picture.html name="tmc-pie" w="300" h="300" w2="600" alt="Tradycyjna medycyna chińska: zabytkowy brązowy model punktów akupunkturowych, karty klasycznego chińskiego zielnika i obraz przedstawiający moksoterapię" loading="eager" %}</div>
 
-W medycynie chińskiej jedna choroba może mieć wiele przyczyn (korzeni), czyli ten sam objaw może mieć bardzo różne przyczyny w zależności od pacjenta np. bezsenność u jednej osoby może być związana z niedoborem krwi, a u kolejnego może być związany z nadmiarem emocji w sercu, a u jeszcze innego z napięciem w wątrobie czyli tzw. zastojem qi wątroby itd. i dlatego każda terapia dobierana jest bardzo indywidualnie.
+Tradycyjna medycyna chińska (TMC) to system medyczny z wielowiekową tradycją. Oficjalne źródła dopatrują się jej początków ok. 2500–3000 lat temu. Oparta jest na różnorodnych metodach terapeutycznych, takich jak: akupunktura, dietetyka, bańki chińskie, masaż leczniczy, ćwiczenia fizyczne, moksoterapia. W 2019 roku Światowa Organizacja Zdrowia (WHO) włączyła tradycyjną medycynę chińską do 11. Międzynarodowej Klasyfikacji Chorób (ICD-11). Piękno medycyny wschodu polega na tym, że traktuje ona człowieka jako całość (podejście holistyczne). Według TMC nie rozdziela się ciała, umysłu i ducha. Diagnoza i leczenie odnoszą się do wszystkich trzech poziomów życia człowieka. Wszystkie te poziomy są ściśle ze sobą powiązane i wywierają na siebie ogromny wpływ.
 
-Aby móc zastosować akupunkturę, moksoterapię, leczenie bańkami czy żywienie terapeutyczne w leczeniu konkretnych schorzeń, niezbędna jest właściwa diagnoza, która opiera się na obserwacji pacjenta, badaniu pulsu i języka oraz na szczegółowym wywiadzie, w którym pytania dotyczą wielu sfer życia pacjenta m.in.: dolegliwości, nawyków żywieniowych, stylu życia, doświadczanych emocji itp. Kluczem jest odnalezienie korzenia choroby, czyli jej pierwotnej, czasami bardzo głęboko ukrytej przyczyny i dobranie terapii tak, aby choroba została wyleczona i już nie powróciła.
+Medycyna zachodnia, niezastąpiona w stanach nagłych i w ciężkich chorobach, często skupia się na leczeniu skutków i patrzy na człowieka wycinkowo. Warto pamiętać o naukach żyjącego na przełomie V i IV w. p.n.e. greckiego filozofa Hipokratesa, uważanego za ojca medycyny zachodniej, który głosił, że najważniejsze w leczeniu jest poznawanie pacjenta, a mniej istotne jest poznanie choroby oraz to, że główną siłą leczącą jest sama natura, a lekarz ma jej jedynie pomagać.
 
-W medycynie chińskiej niezwykle duży nacisk kładziony jest także na profilaktykę, czyli zapobieganie powstawaniu schorzeń. Każdego dnia ciało wysyła nam różne sygnały,a my bardzo często je bagatelizujemy, gdyż nie zdajemy sobie sprawy,że są to ważne znaki, które organizm wysyła nam po to, abyśmy coś w życiu zmienili, a jeśli tego nie zrobimy, to dojdzie do poważniejszych dolegliwości i chorób. Zadaniem terapeuty TCM jest więc dostrzeżenie u pacjenta pierwszych symptomów zaburzenia równowagi organizmu i dobranie takiej terapii, aby nie rozwinęło się poważne schorzenie. Warto więc zgłaszać się do terapeuty TCM już z małymi, czasem „dziwnymi”, niewyjaśnionymi i nieraz bagatelizowanymi przez lekarzy zachodnich symptomami. Moim zdaniem to właśnie w zapobieganiu poważnym chorobom tkwi największa siła medycyny wschodu. Dawni mędrcy uważali,że gdy ktoś kopie studnię dopiero wtedy, gdy odczuwa pragnienie, albo wykuwa broń, gdy bitwa już trwa, można mu tylko zadać pytanie: Czyż nie jest za późno na te działania? (z Kanonu medycyny chińskiej Żółtego Cesarza - Neijing Suwen).
+## Jak wygląda diagnoza
 
-Oczywiście terapie TCM nie są panaceum na wszystko, a efekty końcowe zależą od wielu czynników takich jak np.: stan pacjenta, wiek i zaawansowanie choroby oraz to, czy pacjent współpracuje i w jakim stopniu stosuje się do zaleceń. 
+W medycynie chińskiej jedna choroba może mieć wiele przyczyn (korzeni), czyli ten sam objaw może mieć bardzo różne przyczyny w zależności od pacjenta, np. bezsenność u jednej osoby może być związana z niedoborem krwi, u kolejnej z nadmiarem emocji w sercu, a u jeszcze innej z napięciem w wątrobie, czyli tzw. zastojem qi wątroby. Dlatego każda terapia dobierana jest bardzo indywidualnie.
 
-Zakres wskazań do zastosowania terapii wg TCM:
+Aby móc zastosować akupunkturę, moksoterapię, leczenie bańkami czy żywienie terapeutyczne w leczeniu konkretnych schorzeń, niezbędna jest właściwa diagnoza, która opiera się na obserwacji pacjenta, badaniu pulsu i języka oraz na szczegółowym wywiadzie, w którym pytania dotyczą wielu sfer życia pacjenta, m.in.: dolegliwości, nawyków żywieniowych, stylu życia, doświadczanych emocji itp. Kluczem jest odnalezienie korzenia choroby, czyli jej pierwotnej, czasami bardzo głęboko ukrytej przyczyny, i dobranie terapii tak, aby przywrócić równowagę organizmu i zapobiegać nawrotom dolegliwości.
 
-- Dolegliwości układu trawiennego (niestrawność,mdłości,refluks, wymioty, bóle brzucha, choroby jelit, zgaga itp.)
+## Profilaktyka
+
+W medycynie chińskiej niezwykle duży nacisk kładziony jest także na profilaktykę, czyli zapobieganie powstawaniu schorzeń. Każdego dnia ciało wysyła nam różne sygnały, a my bardzo często je bagatelizujemy, gdyż nie zdajemy sobie sprawy, że są to ważne znaki, które organizm wysyła nam po to, abyśmy coś w życiu zmienili, a jeśli tego nie zrobimy, to dojdzie do poważniejszych dolegliwości i chorób. Zadaniem terapeuty TMC jest więc dostrzeżenie u pacjenta pierwszych symptomów zaburzenia równowagi organizmu i dobranie takiej terapii, aby nie rozwinęło się poważne schorzenie. Warto więc zgłaszać się do terapeuty TMC już z małymi, czasem „dziwnymi”, niewyjaśnionymi i nieraz bagatelizowanymi symptomami. Poważne lub nagłe objawy wymagają jednak konsultacji lekarskiej. Moim zdaniem to właśnie w zapobieganiu poważnym chorobom tkwi największa siła medycyny wschodu. Dawni mędrcy uważali, że gdy ktoś kopie studnię dopiero wtedy, gdy odczuwa pragnienie, albo wykuwa broń, gdy bitwa już trwa, można mu tylko zadać pytanie: „Czyż nie jest za późno na te działania?” (z Kanonu medycyny chińskiej Żółtego Cesarza – Neijing Suwen).
+
+Oczywiście terapie TMC nie są panaceum na wszystko i nie zastępują leczenia lekarskiego, a efekty końcowe zależą od wielu czynników, takich jak np.: stan pacjenta, wiek i zaawansowanie choroby oraz to, czy pacjent współpracuje i w jakim stopniu stosuje się do zaleceń.
+
+## Z czym pacjenci do mnie przychodzą
+
+Terapia TMC może wspierać leczenie między innymi w takich dolegliwościach:
+
+- Dolegliwości układu trawiennego (niestrawność, mdłości, refluks, wymioty, bóle brzucha, choroby jelit, zgaga itp.)
 - Choroby układu oddechowego (zapalenie zatok, kaszel, przeziębienie itp.)
-- Zaburzenia emocjonalne (lęki,stres, depresje, napięcia itp.)
+- Zaburzenia emocjonalne (lęki, stres, depresje, napięcia itp.)
 - Zespoły bólowe spowodowane urazem lub związane z przewlekłą chorobą (bóle pleców, bóle głowy, bóle barku itp.)
-- Zaburzenia ginekologiczne (zespoły napięcia przedmiesiączkowego, ból,nieregularne krwawienia miesięczne itp.)
+- Zaburzenia ginekologiczne (zespoły napięcia przedmiesiączkowego, ból, nieregularne krwawienia miesięczne itp.)
 - Łagodzenie objawów menopauzy
 - Wspomaganie leczenia niepłodności
 - Bezsenność
 - Choroby oczu
 - Choroby jamy ustnej i twarzy
 - Wspieranie organizmu po ciężkich chorobach i wyniszczających terapiach
-- Stany osłabienia, przemęczenie, wyczerpanie, braku odporności oraz wiele innych schorzeń i dolegliwości
-- Przedwczesne starzenie się skóry, zmarszczki, głębokie bruzdy, blizny, przebarwienia ([akupunktura kosmetologiczna](https://akusana.pl/akupunktura-kosmetologiczna)) 
+- Stany osłabienia, przemęczenia, wyczerpania i braku odporności oraz wiele innych schorzeń i dolegliwości
+- Przedwczesne starzenie się skóry, zmarszczki, głębokie bruzdy, blizny, przebarwienia ([akupunktura kosmetologiczna](/akupunktura-kosmetologiczna/))

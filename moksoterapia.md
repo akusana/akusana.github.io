@@ -1,13 +1,13 @@
 ---
-layout: list
-title: Moksoterapia
+layout: page
+title: "Moksoterapia"
+description: "Moksoterapia, czyli ogrzewanie punktów akupunkturowych cygarem ziołowym: na czym polega zabieg i kiedy się go stosuje. Gabinet w Ostrowie Wielkopolskim."
 ---
 
-![Moksoterapia](/assets/img/moksoterapia.jpg){: style="float: right;margin: 5px;"}
+<div class="float round">{% include picture.html name="moksoterapia" w="350" h="287" alt="Moksoterapia: ogrzewanie punktu na ciele cygarem ziołowym" loading="eager" %}</div>
 
-Moksoterapia czyli ogrzewanie za pomocą cygara ziołowego. Swoją nazwę zabieg zawdzięcza roślinie Artemisia moxa, piołun chiński, z której sporządza się cygara służące ogrzewaniu punktów akupunkturowych na ciele.
+Moksoterapia to ogrzewanie punktów akupunkturowych za pomocą cygara ziołowego. Swoją nazwę zabieg zawdzięcza roślinie *Artemisia moxa* (piołun chiński), z której sporządza się cygara służące do ogrzewania wybranych miejsc na ciele.
 
-Ogrzewanie odpowiednich punktów jest jednym z najlepszym sposobów leczenia różnego rodzaju bólu,a także ogólnego osłabienia i wychłodzenia organizmu. Bardzo dobrze działa w przypadku stanów przewlekłych oraz u osłabionych pacjentów w podeszłym wieku. Moksa ma również działanie bakteriobójcze. Jest zabiegiem bardzo przyjemnym. Dodaje energii ciepła, wzmacnia krwiobieg, doenergetyzowuje organizm, sprawia, że następuje mobilizacja systemu immunologicznego. 
+Według tradycyjnej medycyny chińskiej ogrzewanie odpowiednich punktów pomaga w bólu, ogólnym osłabieniu i wychłodzeniu organizmu. Stosowana bywa w stanach przewlekłych oraz u osób osłabionych, a także profilaktycznie. Zabieg jest zazwyczaj odczuwany jako przyjemny.
 
-Warto również profilaktycznie stosować lecznicze oddziaływanie ciepła np. w przypadku słabej odporności i częstych przeziębień także u dzieci.
-Moksa ma szerokie spektrum zastosowań, niemniej jednak nie można jej traktować jako panaceum dla wszystkich osób cierpiących gdyż są pewne wyjątki i przeciwwskazania do jej zastosowania.
+Moksa ma szerokie zastosowanie, ale nie jest panaceum i nie każdy może z niej korzystać. Ponieważ zabieg wiąże się z gorącem i dymem, istnieje ryzyko oparzenia; przeciwwskazania omawiam z pacjentem przed zabiegiem.

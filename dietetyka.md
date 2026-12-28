@@ -1,20 +1,23 @@
 ---
-layout: about
-image: /assets/img/blog/hydejack-9.jpg
-description: >
-  Hydejack is a boutique Jekyll theme for hackers, nerds, and academics,
-  with a focus on personal sites that are meant to impress.
-hide_description: true
-redirect_from:
-  - /download/
+layout: page
+title: "Dietetyka"
+description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produktów według ich termiki i smaku, dieta dopasowana indywidualnie do pacjenta."
 ---
 
-# Dietetyka 
+<div class="float round">{% include picture.html name="dietetyka-pie" w="300" h="300" w2="600" alt="Imbir, jagody goji, zielone warzywa i czerwone suszone owoce" loading="eager" %}</div>
 
-Dietetyka według Tradycyjnej Medycyny Chińskiej należy do najbardziej sprawdzonych, kompleksowych i skutecznych systemów żywieniowych, jakie istnieją. Każdy rodzaj pożywienia, każdy produkt ma swoją "naturalną energię", podstawową naturę termiczną, która w specyficzny sposób oddziałuje na nasz organizm. Jakość termiczna oddziałuje na ciało w sposób ogólny: albo ochładza albo ogrzewa ciało lub tez działa neutralnie.  
+Dietetyka według tradycyjnej medycyny chińskiej (TMC) jest jednym z jej podstawowych filarów, obok akupunktury i moksoterapii. Żywność postrzegana jest nie tylko jako źródło składników odżywczych, ale również jako czynnik wpływający na organizm poprzez swoją naturę termiczną: ogrzewającą, ochładzającą lub neutralną.
 
-Wyróżniamy produkty o naturze **gorącej**, **ciepłej**, **neutralnej**, **chłodnej** i **zimnej** i tu zasada jest prosta np. jeśli u pacjenta został zdiagnozowany nadmiar gorąca, to wtedy zalecane będą dla niego produkty o termice neutralnej i schładzającej np. ogórek, arbuz itd.  
+Jej głównym celem jest wspieranie równowagi organizmu poprzez indywidualny dobór produktów, uwzględniający stan pacjenta, porę roku i styl życia. Zalecenia opierają się na prostych zasadach i wykorzystują powszechnie dostępne produkty.
 
-Każdy produkt ma też swój smak, wyróżniamy ich pięć: **słodki**, **słony**, **kwaśny**, **gorzki**, **ostry**. Każdy z tych smaków ma inne istotne jakości, za pomocą których wpływa na organizm np. smak gorzki powoduje ruch energii w dół. To smak pomocny w leczeniu stanów zapalnych i zakażeń, oczyszcza naczynia krwionośne z wilgotnych, śluzotwórczych złogów cholesterolu i tłuszczów, na ogol zmniejsza tez ciśnienie krwi jak np. seler naciowy oraz żyto, ale smaku gorzkiego powinny unikać osoby niedoborowe, z objawami zimna, osłabione, szczupłe , nerwowe, wysuszone, a także osoby z chorobami kości. 
+## Termika produktów
 
-Dieta jest bardzo indywidualnie dopasowywana do pacjenta oraz jego schorzeń i co najważniejsze jest prosta w zastosowaniu. Nie trzeba posiadać egzotycznych przypraw, trudnych do kupienia produktów czy też wybitnych zdolności kulinarnych. Nie trzeba też liczyć kalorii, wartości odżywczych oraz witamin i składników mineralnych. Dieta dobierana jest ze względu na termikę i smak konkretnych produktów żywieniowych. Pacjent może sam wybierać spośród mnóstwa dostępnych produktów żywieniowych kierując się zaleceniami terapeuty. 
+Wyróżnia się produkty o naturze **gorącej**, **ciepłej**, **neutralnej**, **chłodnej** i **zimnej**. Zasada jest prosta: jeśli u pacjenta zdiagnozowano nadmiar gorąca, zaleca się produkty o termice neutralnej i schładzającej, np. ogórek czy arbuz.
+
+## Pięć smaków
+
+Każdy produkt ma też swój smak: **słodki**, **słony**, **kwaśny**, **gorzki** lub **ostry**. Według tej tradycji każdy smak działa na organizm inaczej, np. smak gorzki powoduje ruch energii w dół.
+
+## Jak wygląda dieta
+
+Dieta jest dopasowywana indywidualnie do pacjenta i jest prosta w zastosowaniu. Nie wymaga egzotycznych przypraw ani trudno dostępnych produktów, a pacjent może sam wybierać spośród wielu produktów, kierując się zaleceniami terapeuty.

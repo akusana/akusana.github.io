@@ -1,0 +1,39 @@
+<aside class="sidebar">
+  <picture class="sidebar-bg" aria-hidden="true">
+    <source media="(min-width: 64em)" type="image/avif" srcset="/assets/img/sidebar-bg.avif">
+    <source media="(min-width: 64em)" type="image/webp" srcset="/assets/img/sidebar-bg.webp">
+    <source media="(min-width: 64em)" srcset="/assets/img/sidebar-bg.jpg">
+    <source type="image/avif" srcset="/assets/img/banner-bg.avif">
+    <source type="image/webp" srcset="/assets/img/banner-bg.webp">
+    <img src="/assets/img/banner-bg.jpg" width="1000" height="372" alt="" decoding="async" fetchpriority="low">
+  </picture>
+  <div class="sidebar-inner">
+    <div class="brand-row">
+      <a class="brand" href="/" aria-label="Akusana – strona główna">
+        <img class="brand-logo" src="/assets/img/logo-96.png" srcset="/assets/img/logo-96.png 1x, /assets/img/logo-192.png 2x" width="96" height="96" alt="" decoding="async">
+        <span class="brand-name">Akusana</span>
+      </a>
+      <p class="tagline">Gabinet akupunktury<span class="dot"> · </span><br class="br-wide">Ostrów Wielkopolski</p>
+      <button class="nav-btn" type="button" aria-expanded="false" aria-controls="menu" hidden>
+        <span class="nav-btn-icon" aria-hidden="true"></span><span class="sr-only">Menu</span>
+      </button>
+    </div>
+    <nav class="site-nav" aria-label="Główne menu">
+      <ul id="menu" class="menu">
+        {%- for item in site.menu %}
+        <li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <p class="side-contact">
+      <a href="tel:{{ site.business.phone }}" aria-label="Zadzwoń: {{ site.business.phone_display }}">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        <span>{{ site.business.phone_display }}</span>
+      </a>
+      <a href="mailto:{{ site.author.email }}" aria-label="Napisz e-mail: {{ site.author.email }}">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.6 7H4v.4l8 5.5 8-5.5V7h-.6L12 12.2z"/></svg>
+        <span class="sr-only">{{ site.author.email }}</span>
+      </a>
+    </p>
+  </div>
+</aside>

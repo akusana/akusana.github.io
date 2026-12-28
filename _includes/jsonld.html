@@ -1,0 +1,41 @@
+{%- assign b = site.business -%}
+{%- if page.url == '/' or page.url == '/kontakt/' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["MedicalBusiness", "LocalBusiness"],
+  "@id": "{{ '/#praktyka' | absolute_url }}",
+  "name": {{ b.name | jsonify }},
+  "alternateName": "Akusana",
+  "description": {{ site.description | strip_newlines | strip | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "image": {{ '/assets/img/og-image.jpg' | absolute_url | jsonify }},
+  "logo": {{ '/assets/img/logo-512.png' | absolute_url | jsonify }},
+  "telephone": {{ b.phone | jsonify }},
+  "email": {{ site.author.email | jsonify }},
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Księdza W. Śmigielskiego 20",
+    "postalCode": {{ b.postal_code | jsonify }},
+    "addressLocality": {{ b.city | jsonify }},
+    "addressCountry": {{ b.country | jsonify }}
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": {{ b.latitude }}, "longitude": {{ b.longitude }} },
+  "hasMap": {{ b.map_url | jsonify }},
+  "areaServed": { "@type": "City", "name": {{ b.city | jsonify }} },
+  "founder": { "@type": "Person", "name": {{ site.author.name | jsonify }} },
+  "knowsAbout": ["akupunktura", "akupunktura kosmetologiczna", "moksoterapia", "dietetyka tradycyjnej medycyny chińskiej"]
+}
+</script>
+{%- elsif page.url != '/404.html' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Akusana", "item": {{ '/' | absolute_url | jsonify }} },
+    { "@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }
+  ]
+}
+</script>
+{%- endif -%}

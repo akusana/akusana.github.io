@@ -1,0 +1,38 @@
+{%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign page_title = page.seo_title | default: page.title -%}
+{%- if page.url == '/' -%}{%- assign full_title = page.seo_title -%}{%- else -%}{%- assign full_title = page_title | append: ' – ' | append: site.title | append: ' · Ostrów Wielkopolski' -%}{%- endif -%}
+{%- assign desc = page.description | default: site.description | strip_newlines | strip -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ full_title | escape }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta name="author" content="{{ site.author.name }}">
+<meta name="robots" content="{% if page.url == '/404.html' %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
+<meta name="theme-color" content="#126466" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c2a2b" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="{{ site.locale }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ full_title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ '/assets/img/og-image.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Akusana – gabinet akupunktury, Ostrów Wielkopolski">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+<script src="{{ '/assets/js/nav.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}" defer></script>
+{% include jsonld.html %}

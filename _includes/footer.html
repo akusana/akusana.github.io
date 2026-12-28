@@ -1,0 +1,31 @@
+{%- assign b = site.business -%}
+<footer class="site-footer">
+  <div class="footer-grid">
+    <section aria-labelledby="f-kontakt">
+      <h2 id="f-kontakt">Kontakt</h2>
+      <address>
+        <strong>Gabinet akupunktury Justyna Pawłowska</strong><br>
+        {{ b.street }}<br>
+        {{ b.postal_code }} {{ b.city }}<br>
+        <span class="muted">{{ b.place_note }}</span>
+      </address>
+      <p>
+        Telefon: <a href="tel:{{ b.phone }}">{{ b.phone_display }}</a><br>
+        E-mail: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      </p>
+      <p><a href="{{ b.map_url | escape }}" rel="noopener" target="_blank">Pokaż na mapie Google<span class="sr-only"> (otwiera się w nowej karcie)</span> ↗</a></p>
+    </section>
+    <section aria-labelledby="f-oferta">
+      <h2 id="f-oferta">Oferta</h2>
+      <ul class="plain">
+        {%- for item in site.menu %}{% if item.url != '/' and item.url != '/kontakt/' %}
+        <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+        {%- endif %}{% endfor %}
+      </ul>
+    </section>
+  </div>
+  <div class="footer-bottom">
+    <p>© {{ site.time | date: '%Y' }} {{ site.author.name }} · Akusana</p>
+    <p class="muted">Informacje na stronie mają charakter ogólny i nie zastępują konsultacji lekarskiej.</p>
+  </div>
+</footer>

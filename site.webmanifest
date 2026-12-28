@@ -1,0 +1,13 @@
+{
+  "name": "Akusana – gabinet akupunktury",
+  "short_name": "Akusana",
+  "lang": "pl",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#faf6ef",
+  "theme_color": "#126466",
+  "icons": [
+    { "src": "/assets/img/logo-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
