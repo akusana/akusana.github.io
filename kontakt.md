@@ -6,7 +6,7 @@ description: "Kontakt i dojazd: gabinet akupunktury Justyna Pawłowska, ul. Ksi�
 
 <div class="contact-card">
   <address>
-    <strong>Gabinet akupunktury Justyna Pawłowska</strong><br>
+    <strong>Akusana – Gabinet akupunktury i medycyny chińskiej Justyna Pawłowska</strong><br>
     {{ site.business.street }}<br>
     {{ site.business.postal_code }} {{ site.business.city }}<br>
     <br>{{ site.business.place_note }}
