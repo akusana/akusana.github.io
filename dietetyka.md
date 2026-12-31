@@ -9,11 +9,11 @@ description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produkt�
 
 Dietetyka według tradycyjnej medycyny chińskiej (TMC) jest jednym z jej podstawowych filarów, obok akupunktury i moksoterapii. Żywność postrzegana jest nie tylko jako źródło składników odżywczych, ale również jako czynnik wpływający na organizm poprzez swoją naturę termiczną: ogrzewającą, ochładzającą lub neutralną.
 
-Jej głównym celem jest wspieranie równowagi organizmu poprzez indywidualny dobór produktów, uwzględniający stan pacjenta, porę roku i styl życia. Zalecenia opierają się na prostych zasadach i wykorzystują powszechnie dostępne produkty.
+Jej głównym celem jest wspieranie równowagi organizmu poprzez indywidualny dobór produktów, uwzględniający stan zdrowia, porę roku i styl życia. Zalecenia opierają się na prostych zasadach i wykorzystują powszechnie dostępne produkty.
 
 ## Termika produktów
 
-Wyróżnia się produkty o naturze **gorącej**, **ciepłej**, **neutralnej**, **chłodnej** i **zimnej**. Zasada jest prosta: jeśli u pacjenta zdiagnozowano nadmiar gorąca, zaleca się produkty o termice neutralnej i schładzającej, np. ogórek czy arbuz.
+Wyróżnia się produkty o naturze **gorącej**, **ciepłej**, **neutralnej**, **chłodnej** i **zimnej**. Zasada jest prosta: jeśli u danej osoby zdiagnozowano nadmiar gorąca, zaleca się produkty o termice neutralnej i schładzającej, np. ogórek czy arbuz.
 
 ## Pięć smaków
 
@@ -21,4 +21,4 @@ Każdy produkt ma też swój smak: **słodki**, **słony**, **kwaśny**, **gorzk
 
 ## Jak wygląda dieta
 
-Dieta jest dopasowywana indywidualnie do pacjenta i jest prosta w zastosowaniu. Nie wymaga egzotycznych przypraw ani trudno dostępnych produktów, a pacjent może sam wybierać spośród wielu produktów, kierując się zaleceniami terapeuty.
+Dieta jest dopasowywana indywidualnie do każdej osoby i jest prosta w zastosowaniu. Nie wymaga egzotycznych przypraw ani trudno dostępnych produktów, a wybór produktów jest szeroki i opiera się na zaleceniach terapeuty.

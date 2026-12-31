@@ -5,7 +5,7 @@ seo_title: "Akupunktura w Ostrowie Wielkopolskim – czy boli? | Akusana"
 description: "Akupunktura w Ostrowie Wielkopolskim: jak wygląda zabieg, ile trwa cykl leczenia i czy akupunktura boli. Igły sterylne, jednorazowego użytku."
 ---
 
-<div class="float round">{% include picture.html name="akupunktura" w="350" h="298" alt="Zabieg akupunktury: igły wkłuwane w plecy pacjenta" loading="eager" %}</div>
+<div class="float round">{% include picture.html name="akupunktura" w="350" h="298" alt="Zabieg akupunktury: igły wkłuwane w plecy" loading="eager" %}</div>
 
 Według tradycyjnej medycyny chińskiej ciało ludzkie posiada wyznaczone szlaki (meridiany), którymi krąży energia „Qi”. Harmonijny, stały i łagodny przepływ „Qi” przez meridiany oznacza zdrowie – rozumiane w medycynie chińskiej szeroko: jako zdrowe ciało, jasność umysłu, bogactwo i powodzenie. Natomiast symptomy choroby pojawiają się wtedy, gdy przepływ energii zostaje zakłócony.
 

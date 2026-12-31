@@ -7,11 +7,11 @@ description: "Gabinet akupunktury Justyny Pawłowskiej w Ostrowie Wielkopolskim:
 
 <div class="float round">{% include picture.html name="myphoto" w="360" h="360" w2="720" alt="Justyna Pawłowska" loading="eager" %}</div>
 
-Moja przygoda z medycyną chińską rozpoczęła się w 2015 roku. Wtedy rozpoczęłam naukę w szkole Dietetyki Tradycyjnej Medycyny Chińskiej (TMC) w Warszawie, prowadzonej przez dr Agnieszkę Krzemińską. To, co najbardziej urzekło mnie w terapiach Dalekiego Wschodu, to niezwykłe i bardzo indywidualne oraz holistyczne podejście do każdego pacjenta.
+Moja przygoda z medycyną chińską rozpoczęła się w 2015 roku. Wtedy rozpoczęłam naukę w szkole Dietetyki Tradycyjnej Medycyny Chińskiej (TMC) w Warszawie, prowadzonej przez dr Agnieszkę Krzemińską. To, co najbardziej urzekło mnie w terapiach Dalekiego Wschodu, to niezwykłe i bardzo indywidualne oraz holistyczne podejście do każdego człowieka.
 
 Od tamtej pory nauka TMC stała się moją pasją oraz fantastyczną i niekończącą się przygodą.
 
-Praca z pacjentami oraz pomaganie im daje mi ogromną radość i satysfakcję, a efekty działania terapii według TMC zaskakują mnie każdego dnia. Czasami wystarczy zrobić tak niewiele, by zmienić tak wiele w życiu pacjenta. Nawet jeśli czasem nie uda się całkowicie wyleczyć choroby, to w znacznym stopniu można poprawić stan pacjenta i jakość jego życia. Zmniejszyć ból lub poprawić jego stan psychiczny, co wielokrotnie okazuje się kluczowe w dalszym dochodzeniu do zdrowia.
+Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfakcję. Czasami wystarczy zrobić niewiele, by zauważalnie poprawić codzienne życie osoby, która do mnie przychodzi. Terapia nie zastępuje leczenia lekarskiego, ale może je wspierać: łagodzić ból, poprawiać samopoczucie i kondycję psychiczną, co wielokrotnie okazuje się ważne w drodze do zdrowia.
 
 > "Kiedy serce wolne jest od trosk, ciało może wszystko" **Sun Simiao**
 

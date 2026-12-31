@@ -11,7 +11,7 @@ Jesteś umówiony/a na pierwszą wizytę? Oto kilka wskazówek, jak się do niej
 
 ## Jak przebiega wizyta
 
-Wizyta rozpoczyna się od badania pulsu, następnie przeprowadzany jest długi, wnikliwy wywiad. Po wywiadzie dokonywane są oględziny języka, a czasem jeszcze raz badany jest puls. W oparciu o puls, wygląd języka i wywiad stawiana jest diagnoza, a następnie, w zależności od niej, przeprowadzany jest odpowiednio dobrany zabieg z zakresu medycyny chińskiej (akupunktura, moksoterapia, bańki, masaż). Pacjent otrzymuje także wskazówki dietetyczne.
+Wizyta rozpoczyna się od badania pulsu, następnie przeprowadzany jest długi, wnikliwy wywiad. Po wywiadzie dokonywane są oględziny języka, a czasem jeszcze raz badany jest puls. W oparciu o puls, wygląd języka i wywiad stawiana jest diagnoza, a następnie, w zależności od niej, przeprowadzany jest odpowiednio dobrany zabieg z zakresu medycyny chińskiej (akupunktura, moksoterapia, bańki, masaż). Otrzymujesz także wskazówki dietetyczne.
 
 ## Jak się przygotować
 

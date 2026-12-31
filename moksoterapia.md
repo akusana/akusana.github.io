@@ -11,4 +11,4 @@ Moksoterapia to ogrzewanie punktów akupunkturowych za pomocą cygara ziołowego
 
 Według tradycyjnej medycyny chińskiej ogrzewanie odpowiednich punktów pomaga w bólu, ogólnym osłabieniu i wychłodzeniu organizmu. Stosowana bywa w stanach przewlekłych oraz u osób osłabionych, a także profilaktycznie. Zabieg jest zazwyczaj odczuwany jako przyjemny.
 
-Moksa ma szerokie zastosowanie, ale nie jest panaceum i nie każdy może z niej korzystać. Ponieważ zabieg wiąże się z gorącem i dymem, istnieje ryzyko oparzenia; przeciwwskazania omawiam z pacjentem przed zabiegiem.
+Moksa ma szerokie zastosowanie, ale nie jest panaceum i nie każdy może z niej korzystać. Ponieważ zabieg wiąże się z gorącem i dymem, istnieje ryzyko oparzenia; przeciwwskazania omawiam z Tobą przed zabiegiem.
