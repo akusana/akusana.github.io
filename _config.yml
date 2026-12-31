@@ -26,7 +26,7 @@ business:
   place_note: <strong>Gabinet nr 7</strong> na 1. piętrze budynku <strong>Tatko</strong>, obok rentgena
   latitude: 51.6438095
   longitude: 17.8299604
-  map_url: https://www.google.com/maps/search/?api=1&query=Ksi%C4%99dza+W.+%C5%9Amigielskiego+20%2C+63-400+Ostr%C3%B3w+Wielkopolski
+  map_url: https://www.google.com/maps/search/?api=1&query=Justyna+Paw%C5%82owska+Akupunktura&query_place_id=ChIJrWbRiPq1GkcR4J6dFcvKI7I
 
 menu:
   - { title: O mnie,                       url: / }
