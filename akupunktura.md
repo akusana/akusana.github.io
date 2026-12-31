@@ -19,7 +19,7 @@ Zabieg polega na nakłuwaniu i stymulacji odpowiednich punktów rozmieszczonych 
 
 Akupunktura bywa stosowana jako uzupełnienie konwencjonalnego leczenia, a jej skuteczność w niektórych dolegliwościach, np. w przewlekłym bólu, jest przedmiotem badań naukowych. Na temat akupunktury powstało już tysiące prac naukowych.
 
-Wybrane badania i wytyczne dotyczące akupunktury (źródła w języku angielskim). Dotyczą przede wszystkim przewlekłego bólu i bólów głowy, w innych dolegliwościach dowody są słabsze albo badania wciąż trwają.
+Wybrane badania i wytyczne dotyczące akupunktury (źródła w języku angielskim).
 
 - [Vickers A. i wsp., *Acupuncture for chronic pain: update of an individual patient data meta-analysis*, The Journal of Pain 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5927830/) (po angielsku) – metaanaliza 39 badań z udziałem 20 827 uczestników: osoby korzystające z akupunktury zgłaszały średnio mniejszy ból niż osoby z grupy bez akupunktury; w porównaniu z akupunkturą pozorowaną różnica była mniejsza.
 - [Vickers A., Linde K., *Acupuncture for chronic pain*, JAMA 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4036643/) (po angielsku) – podsumowanie wcześniejszej metaanalizy (29 badań, 17 922 uczestników).
