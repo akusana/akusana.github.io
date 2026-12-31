@@ -7,7 +7,7 @@ description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produkt�
 
 <div class="float round">{% include picture.html name="dietetyka-pie" w="300" h="300" w2="600" alt="Imbir, jagody goji, zielone warzywa i czerwone suszone owoce" loading="eager" %}</div>
 
-Dietetyka według Tradycyjnej Medycyny Chińskiej (TMC) jest jednym z jej podstawowych filarów, obok akupunktury i moksoterapii. Żywność postrzegana jest nie tylko jako źródło składników odżywczych, ale również jako czynnik wpływający na organizm poprzez swoją naturę termiczną i smak.
+Dietetyka według tradycyjnej medycyny chińskiej (TMC) jest jednym z jej podstawowych filarów, obok akupunktury i moksoterapii. Żywność postrzegana jest nie tylko jako źródło składników odżywczych, ale również jako czynnik wpływający na organizm poprzez swoją naturę termiczną i smak.
 
 Jej głównym celem jest wspieranie równowagi organizmu poprzez indywidualny dobór produktów, uwzględniający stan zdrowia, porę roku i styl życia. Zalecenia opierają się na prostych zasadach i wykorzystują powszechnie dostępne produkty.
 

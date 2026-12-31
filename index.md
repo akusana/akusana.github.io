@@ -7,7 +7,7 @@ description: "Gabinet akupunktury Justyny Pawłowskiej w Ostrowie Wielkopolskim:
 
 <div class="float round">{% include picture.html name="myphoto" w="360" h="360" w2="720" alt="Justyna Pawłowska" loading="eager" %}</div>
 
-Moja przygoda z medycyną chińską rozpoczęła się w 2015 roku. Wtedy rozpoczęłam naukę w szkole Dietetyki Tradycyjnej Medycyny Chińskiej (TMC) w Warszawie, prowadzonej przez dr Agnieszkę Krzemińską. To, co najbardziej urzekło mnie w terapiach Dalekiego Wschodu, to niezwykłe i bardzo indywidualne oraz holistyczne podejście do każdego człowieka.
+Moja przygoda z medycyną chińską rozpoczęła się w 2015 roku. Wtedy rozpoczęłam naukę w szkole dietetyki tradycyjnej medycyny chińskiej (TMC) w Warszawie, prowadzonej przez dr Agnieszkę Krzemińską. To, co najbardziej urzekło mnie w terapiach Dalekiego Wschodu, to niezwykłe i bardzo indywidualne oraz holistyczne podejście do każdego człowieka.
 
 Od tamtej pory nauka TMC stała się moją pasją oraz fantastyczną i niekończącą się przygodą.
 
@@ -15,9 +15,9 @@ Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfak
 
 > "Kiedy serce wolne jest od trosk, ciało może wszystko" **Sun Simiao**
 
-## Moja edukacja z zakresu Tradycyjnej Medycyny Chińskiej
+## Moja edukacja z zakresu tradycyjnej medycyny chińskiej
 
-- Dietetyka Tradycyjnej Medycyny Chińskiej (TMC), dr Agnieszka Krzemińska, lata 2015–2016
+- Dietetyka tradycyjnej medycyny chińskiej (TMC), dr Agnieszka Krzemińska, lata 2015–2016
 - Zdrowie kobiety - Jak pielęgnować witalność i dobre samopoczucie we wszystkich okresach życia, dr Agnieszka Krzemińska, rok 2017
 - Konferencja „Wspólna medycyna – razem dla pacjenta”, rok 2017
 - Dwuletnia szkoła akupunktury „Acuart” - lek. med. Bartosz Chmielnicki, lata 2018–2019
@@ -33,12 +33,12 @@ Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfak
   - Technika likwidacji zmarszczek przez pinezkowanie, lek. med. neurolog Igor Sołowiow, rok 2021
   - Technika stu punktów piękności, lek. med. neurolog Igor Sołowiow, rok 2021
   - Technika enterodermalna, lek. med. neurolog Igor Sołowiow, rok 2021
-- Palpacja w diagnostyce - znaczenie bolesności punktów w Medycynie Chińskiej, dr Hamid Montakab, rok 2022
+- Palpacja w diagnostyce - znaczenie bolesności punktów w medycynie chińskiej, dr Hamid Montakab, rok 2022
 - Badanie pulsu. Zaawansowane techniki diagnostyczne (kurs), SHIFEN – Michał Richter, rok 2023
 - Płaszcz ścięgnisto-mięśniowy – punkty akupunkturowe dla fizjoterapeutów (kurs online), SHIFEN – Michał Richter, rok 2023
 - Energetyka punktów Luo (kurs online), SHIFEN – Michał Richter, rok 2023
-- Dwudniowa Konferencja Grzybowa – Grzyby witalne w Medycynie Chińskiej, TCM Brand, rok 2023
-- Zimno według Medycyny Chińskiej (webinar), SHIFEN – Michał Richter, rok 2023
+- Dwudniowa Konferencja Grzybowa – Grzyby witalne w medycynie chińskiej, TCM Brand, rok 2023
+- Zimno według medycyny chińskiej (webinar), SHIFEN – Michał Richter, rok 2023
 - Kursy online SHIFEN – Michał Richter, rok 2024:
   - Gorąco Wątroby – podejście zindywidualizowane
   - Niedobór Qi Płuc – podejście zindywidualizowane
@@ -49,7 +49,7 @@ Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfak
 
 <ul class="diplomas">
   <li>{% include picture.html name="dyplom-acuart" w="300" h="431" w2="600" alt="Dyplom ukończenia dwuletniej szkoły akupunktury Acuart" %}</li>
-  <li>{% include picture.html name="dyplom-dietetyka-tcm" w="300" h="431" w2="600" alt="Dyplom ukończenia szkoły Dietetyki Tradycyjnej Medycyny Chińskiej" %}</li>
+  <li>{% include picture.html name="dyplom-dietetyka-tcm" w="300" h="431" w2="600" alt="Dyplom ukończenia szkoły dietetyki tradycyjnej medycyny chińskiej" %}</li>
   <li>{% include picture.html name="dyplom-tcm-congress" w="300" h="431" w2="600" alt="Certyfikat udziału w Międzynarodowym Kongresie Medycyny Chińskiej w Krakowie" %}</li>
   <li>{% include picture.html name="dyplom-zdrowie-kobiety" w="300" h="431" w2="600" alt="Certyfikat szkolenia „Zdrowie kobiety”" %}</li>
   <li>{% include picture.html name="dyplom-degeneracyjne" w="300" h="435" w2="600" alt="Zaświadczenie o ukończeniu kursu „Choroby degeneracyjne: Alzheimer, Parkinson, demencja”, TCM Edukacja, 2025" %}</li>
