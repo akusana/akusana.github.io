@@ -7,9 +7,10 @@
 {%- assign base = '/assets/img/' | append: include.name | append: '-' -%}
 {%- assign w1 = include.w -%}
 {%- assign src1 = base | append: w1 -%}
+{%- assign formats = 'avif,webp' | split: ',' -%}
 <picture>
-  {%- for fmt in 'avif,webp' | split: ',' %}
-  <source type="image/{{ fmt }}" srcset="{{ src1 }}.{{ fmt }}{% if include.w2 %}, {{ base | append: include.w2 }}.{{ fmt }} 2x{% endif %}">
+  {%- for fmt in formats %}
+  <source type="image/{{ fmt }}" srcset="{{ src1 }}.{{ fmt }}{% if include.w2 %} 1x, {{ base | append: include.w2 }}.{{ fmt }} 2x{% endif %}">
   {%- endfor %}
-  <img src="{{ src1 }}.jpg"{% if include.w2 %} srcset="{{ src1 }}.jpg, {{ base | append: include.w2 }}.jpg 2x"{% endif %} width="{{ w1 }}" height="{{ include.h }}" alt="{{ include.alt }}"{% if include.class %} class="{{ include.class }}"{% endif %} loading="{{ include.loading | default: 'lazy' }}" decoding="async">
+  <img src="{{ src1 }}.jpg"{% if include.w2 %} srcset="{{ src1 }}.jpg 1x, {{ base | append: include.w2 }}.jpg 2x"{% endif %} width="{{ w1 }}" height="{{ include.h }}" alt="{{ include.alt }}"{% if include.class %} class="{{ include.class }}"{% endif %} loading="{{ include.loading | default: 'lazy' }}" decoding="async">
 </picture>
