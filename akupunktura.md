@@ -13,7 +13,7 @@ Według tradycyjnej medycyny chińskiej ciało ludzkie posiada wyznaczone szlaki
 
 Zabiegi akupunktury mają za zadanie przywrócić swobodny przepływ energii w organizmie, dodać energii do narządów, w których jej brakuje, i zredukować ją, gdy w jakimś miejscu jest jej za dużo. Akupunktura, choć kojarzy się z igłami, zazwyczaj nie jest zabiegiem bolesnym. Oczywiście odczucia podczas nakłuwania są kwestią bardzo indywidualną, ale generalnie akupunktura jest zabiegiem przyjemnym i relaksującym.
 
-Zabieg polega na nakłuwaniu i stymulacji odpowiednich punktów rozmieszczonych na ciele człowieka, takich punktów jest kilkaset. Najczęściej nakłuwane są punkty na rękach i nogach, są to tzw. punkty antyczne. Podczas jednego zabiegu nakłuwa się zazwyczaj kilka lub kilkanaście punktów. Igły do zabiegu są sterylne, jednorazowego użytku. Terapia to zazwyczaj 10–12 zabiegów. W leczeniu poważniejszych schorzeń używa się większej liczby zabiegów. Jak przebiega pierwsza wizyta i jak się do niej przygotować, opisuję na stronie [Przed pierwszą wizytą](/przedwizyta/).
+Zabieg polega na nakłuwaniu i stymulacji odpowiednich punktów rozmieszczonych na ciele człowieka, takich punktów jest kilkaset. Najczęściej nakłuwane są punkty na rękach i nogach, są to tzw. punkty antyczne. Podczas jednego zabiegu nakłuwa się zazwyczaj kilka lub kilkanaście punktów. Igły do zabiegu są sterylne, jednorazowego użytku. Terapia to zazwyczaj 10–12 zabiegów. Jak przebiega pierwsza wizyta i jak się do niej przygotować, opisuję na stronie [Przed pierwszą wizytą](/przedwizyta/).
 
 ## Co mówią badania naukowe?
 
