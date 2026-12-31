@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "O mnie"
-seo_title: "Akusana – gabinet akupunktury w Ostrowie Wielkopolskim"
+seo_title: "Akusana – Gabinet akupunktury i medycyny chińskiej Justyna Pawłowska"
 description: "Gabinet akupunktury Justyny Pawłowskiej w Ostrowie Wielkopolskim: akupunktura, akupunktura kosmetologiczna, moksoterapia, dietetyka TMC. Tel. 609 26 28 28."
 ---
 
