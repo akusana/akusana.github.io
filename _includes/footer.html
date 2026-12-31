@@ -1,6 +1,7 @@
 {%- assign b = site.business -%}
 <footer class="site-footer">
   <div class="footer-grid">
+    {%- unless page.url == '/kontakt/' %}
     <section aria-labelledby="f-kontakt">
       <h2 id="f-kontakt">Kontakt</h2>
       <address>
@@ -15,6 +16,7 @@
       </p>
       <p><a href="{{ b.map_url | escape }}" rel="noopener" target="_blank">Pokaż na mapie Google<span class="sr-only"> (otwiera się w nowej karcie)</span> ↗</a></p>
     </section>
+    {%- endunless %}
     <section aria-labelledby="f-oferta">
       <h2 id="f-oferta">Oferta</h2>
       <ul class="plain">
