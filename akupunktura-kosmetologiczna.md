@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Akupunktura kosmetologiczna"
+seo_title: "Akupunktura twarzy – Ostrów Wielkopolski | Akusana"
 description: "Akupunktura kosmetologiczna twarzy w Ostrowie Wielkopolskim: jak przebiega kuracja, techniki nakłuwania i przeciwwskazania do zabiegu."
 ---
 

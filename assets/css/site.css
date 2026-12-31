@@ -98,6 +98,8 @@ main { flex: 1 0 auto; }
 .eyebrow { font: 600 .82rem/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--gold-deep); margin: 0 0 1rem; }
 .lead { font-size: clamp(1.2rem, 1.1rem + .4vw, 1.4rem); line-height: 1.6; color: var(--ink-soft); max-width: 36rem; }
 .intro h1 { border: 0; padding: 0; margin-bottom: 1.1rem; } .intro h1::after { content: none; }
+.next-step { clear: both; margin-top: 2.8rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+.next-step .btn-row { margin-top: 0; } .next-links { margin: 1rem 0 0; }
 .btn-row { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.6rem 0 0; }
 .btn { display: inline-block; padding: .75rem 1.5rem; border-radius: 999px; font-weight: 600; text-decoration: none; border: 2px solid var(--teal-700); }
 .btn-primary { background: var(--teal-700); color: #fff; } .btn-primary:hover { background: var(--teal-800); color: #fff; }

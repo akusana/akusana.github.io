@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Przed pierwszą wizytą"
+seo_title: "Pierwsza wizyta u akupunkturzysty – jak się przygotować?"
 description: "Jak przygotować się do pierwszej wizyty w gabinecie akupunktury: przebieg wizyty i praktyczne wskazówki przed zabiegiem."
 ---
 

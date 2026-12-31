@@ -6,4 +6,15 @@ layout: default
   <div class="prose">
   {{ content }}
   </div>
+  {%- unless page.cta == false %}
+  <aside class="next-step" aria-label="Umów wizytę">
+    <p class="btn-row">
+      <a class="btn btn-primary" href="tel:{{ site.business.phone }}">Umów wizytę: {{ site.business.phone_display }}</a>
+      {%- if page.url != '/przedwizyta/' %}
+      <a class="btn btn-ghost" href="/przedwizyta/">Jak przygotować się do wizyty</a>
+      {%- endif %}
+    </p>
+    <p class="next-links"><a href="/kontakt/">Kontakt i dojazd</a></p>
+  </aside>
+  {%- endunless %}
 </article>

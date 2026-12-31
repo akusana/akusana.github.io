@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Moksoterapia"
+seo_title: "Moksoterapia (moksa) – Ostrów Wielkopolski | Akusana"
 description: "Moksoterapia, czyli ogrzewanie punktów akupunkturowych cygarem ziołowym: na czym polega zabieg i kiedy się go stosuje. Gabinet w Ostrowie Wielkopolskim."
 ---
 

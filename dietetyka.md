@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Dietetyka"
+seo_title: "Dietetyka medycyny chińskiej – Ostrów Wielkopolski | Akusana"
 description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produktów według ich termiki i smaku, dieta dopasowana indywidualnie do pacjenta."
 ---
 

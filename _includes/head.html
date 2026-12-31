@@ -1,6 +1,6 @@
 {%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
 {%- assign page_title = page.seo_title | default: page.title -%}
-{%- if page.url == '/' -%}{%- assign full_title = page.seo_title -%}{%- else -%}{%- assign full_title = page_title | append: ' – ' | append: site.title | append: ' · Ostrów Wielkopolski' -%}{%- endif -%}
+{%- if page.url == '/' or page.seo_title -%}{%- assign full_title = page_title -%}{%- else -%}{%- assign full_title = page_title | append: ' – ' | append: site.title | append: ' · Ostrów Wielkopolski' -%}{%- endif -%}
 {%- assign desc = page.description | default: site.description | strip_newlines | strip -%}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

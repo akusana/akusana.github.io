@@ -1,7 +1,9 @@
 ---
 layout: page
 title: "Kontakt"
+seo_title: "Kontakt i dojazd – Akupunktura Ostrów Wielkopolski | Akusana"
 description: "Kontakt i dojazd: gabinet akupunktury Justyna Pawłowska, ul. Księdza W. Śmigielskiego 20, Ostrów Wielkopolski. Telefon 609 26 28 28."
+cta: false
 ---
 
 <div class="contact-card">
