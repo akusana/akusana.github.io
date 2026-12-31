@@ -11,11 +11,9 @@ Moja przygoda z medycyną chińską rozpoczęła się w 2015 roku. Wtedy rozpocz
 
 Od tamtej pory nauka TMC stała się moją pasją oraz fantastyczną i niekończącą się przygodą.
 
-Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfakcję. Czasami wystarczy zrobić niewiele, by zauważalnie poprawić codzienne życie osoby, która do mnie przychodzi. Terapia nie zastępuje leczenia konwencjonalnego, ale może je wspierać: łagodzić ból, poprawiać samopoczucie i kondycję psychiczną, co wielokrotnie okazuje się ważne w drodze do zdrowia.
+Najwięcej satysfakcji daje mi praca z ludźmi. Czasami wystarczy zrobić niewiele, by zauważalnie poprawić codzienne życie osoby, która do mnie przychodzi. Terapia nie zastępuje leczenia konwencjonalnego, ale może je wspierać: łagodzić ból, poprawiać samopoczucie i kondycję psychiczną, co wielokrotnie okazuje się ważne w drodze do zdrowia.
 
-> "Kiedy serce wolne jest od trosk, ciało może wszystko" **Sun Simiao**
-
-## Moja edukacja z zakresu tradycyjnej medycyny chińskiej
+## Wykształcenie i szkolenia
 
 - Dietetyka tradycyjnej medycyny chińskiej (TMC), dr Agnieszka Krzemińska, lata 2015–2016
 - Zdrowie kobiety - Jak pielęgnować witalność i dobre samopoczucie we wszystkich okresach życia, dr Agnieszka Krzemińska, rok 2017
