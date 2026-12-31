@@ -15,7 +15,7 @@ Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfak
 
 > "Kiedy serce wolne jest od trosk, ciało może wszystko" **Sun Simiao**
 
-## Moja edukacja z zakresu tradycyjnej medycyny chińskiej
+## Moja edukacja z zakresu Tradycyjnej Medycyny Chińskiej
 
 - Dietetyka Tradycyjnej Medycyny Chińskiej (TMC), dr Agnieszka Krzemińska, lata 2015–2016
 - Zdrowie kobiety - Jak pielęgnować witalność i dobre samopoczucie we wszystkich okresach życia, dr Agnieszka Krzemińska, rok 2017
