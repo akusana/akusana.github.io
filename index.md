@@ -25,7 +25,7 @@ Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfak
 - Międzynarodowy Kongres Medycyny Chińskiej w Krakowie, rok 2018
 - Akupunktura w zaburzeniach metabolicznych - choroby tarczycy, cukrzyca. Rani Ayal, rok 2019
 - Akupunktura w ginekologii, Rani Ayal, rok 2019
-- Akupunktura konstytucyjna, Rani Ayal, rok 2020
+- Szkoła Akupunktury Konstytucyjnej - Stems and Branches - Rani Ayal, lata 2019-2023
 - Leczenie bólu za pomocą punktów barier, dr Hamid Montakab, rok 2020
 - Akupunktura w leczeniu bólu głowy, dr Hamid Montakab, rok 2020
 - Akupunktura w leczeniu narządów zmysłu, dr Hamid Montakab, rok 2020
