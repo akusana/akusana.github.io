@@ -18,12 +18,12 @@ Najwięcej satysfakcji daje mi praca z ludźmi. Czasami wystarczy zrobić niewie
 - Dietetyka tradycyjnej medycyny chińskiej (TMC), dr Agnieszka Krzemińska, lata 2015–2016
 - Zdrowie kobiety - Jak pielęgnować witalność i dobre samopoczucie we wszystkich okresach życia, dr Agnieszka Krzemińska, rok 2017
 - Konferencja „Wspólna medycyna – razem dla pacjenta”, rok 2017
-- Dwuletnia szkoła akupunktury „Acuart” - lek. med. Bartosz Chmielnicki, lata 2018–2019
-- Akupunktura Shen - emocje, Yair Maimon, rok 2018
+- Dwuletnia szkoła akupunktury „Acuart”, lek. med. Bartosz Chmielnicki, lata 2018–2019
+- Akupunktura Shen – emocje, Yair Maimon, rok 2018
 - Międzynarodowy Kongres Medycyny Chińskiej w Krakowie, rok 2018
-- Akupunktura w zaburzeniach metabolicznych - choroby tarczycy, cukrzyca. Rani Ayal, rok 2019
+- Akupunktura w zaburzeniach metabolicznych – choroby tarczycy, cukrzyca, Rani Ayal, rok 2019
 - Akupunktura w ginekologii, Rani Ayal, rok 2019
-- Szkoła Akupunktury Konstytucyjnej - Stems and Branches - Rani Ayal, lata 2019-2023
+- Szkoła Akupunktury Konstytucyjnej „Stems and Branches”, Rani Ayal, lata 2019–2023
 - Leczenie bólu za pomocą punktów barier, dr Hamid Montakab, rok 2020
 - Akupunktura w leczeniu bólu głowy, dr Hamid Montakab, rok 2020
 - Akupunktura w leczeniu narządów zmysłu, dr Hamid Montakab, rok 2020
@@ -31,7 +31,7 @@ Najwięcej satysfakcji daje mi praca z ludźmi. Czasami wystarczy zrobić niewie
   - Technika likwidacji zmarszczek przez pinezkowanie, lek. med. neurolog Igor Sołowiow, rok 2021
   - Technika stu punktów piękności, lek. med. neurolog Igor Sołowiow, rok 2021
   - Technika enterodermalna, lek. med. neurolog Igor Sołowiow, rok 2021
-- Palpacja w diagnostyce - znaczenie bolesności punktów w medycynie chińskiej, dr Hamid Montakab, rok 2022
+- Palpacja w diagnostyce – znaczenie bolesności punktów w medycynie chińskiej, dr Hamid Montakab, rok 2022
 - Badanie pulsu. Zaawansowane techniki diagnostyczne (kurs), SHIFEN – Michał Richter, rok 2023
 - Płaszcz ścięgnisto-mięśniowy – punkty akupunkturowe dla fizjoterapeutów (kurs online), SHIFEN – Michał Richter, rok 2023
 - Energetyka punktów Luo (kurs online), SHIFEN – Michał Richter, rok 2023
