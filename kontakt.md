@@ -8,7 +8,8 @@ cta: false
 
 <div class="contact-card">
   <address>
-    <strong>Gabinet akupunktury i medycyny chińskiej Justyna Pawłowska</strong><br>
+    <strong>Justyna Pawłowska</strong><br>
+    Gabinet akupunktury i medycyny chińskiej Akusana<br>
     {{ site.business.street }}<br>
     {{ site.business.postal_code }} {{ site.business.city }}<br>
     <br>{{ site.business.place_note }}

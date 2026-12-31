@@ -7,11 +7,11 @@ description: "Moksoterapia, czyli ogrzewanie punktów akupunkturowych cygarem zi
 
 <div class="float round">{% include picture.html name="moksoterapia" w="350" h="287" alt="Moksoterapia: ogrzewanie punktu na ciele cygarem ziołowym" loading="eager" %}</div>
 
-Moksoterapia to ogrzewanie punktów akupunkturowych za pomocą cygara ziołowego. Swoją nazwę zabieg zawdzięcza roślinie *Artemisia moxa* (piołun chiński), z której sporządza się cygara służące do ogrzewania wybranych miejsc na ciele.
+Podczas moksoterapii ogrzewam wybrane punkty na ciele za pomocą ziołowego cygara zwanego moksą. Swoją nazwę zabieg zawdzięcza roślinie *Artemisia moxa* (piołun chiński), z której sporządza się cygara.
 
-## Kiedy stosuje się moksoterapię
+## Kiedy stosuje się moksoterapię?
 
-Według tradycyjnej medycyny chińskiej ogrzewanie odpowiednich punktów pomaga w bólu, ogólnym osłabieniu i wychłodzeniu organizmu. Stosowana bywa w stanach przewlekłych oraz u osób osłabionych, a także profilaktycznie. Zabieg jest zazwyczaj odczuwany jako przyjemny.
+Według tradycyjnej medycyny chińskiej ogrzewanie odpowiednich punktów pomaga w bólu, ogólnym osłabieniu i wychłodzeniu organizmu. Stosowana bywa u osób osłabionych, a także profilaktycznie. Zabieg jest zazwyczaj odczuwany jako przyjemny.
 
 ## Bezpieczeństwo i przeciwwskazania
 

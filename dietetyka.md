@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Dietetyka"
+title: "Dietetyka według tradycyjnej medycyny chińskiej"
 seo_title: "Dietetyka medycyny chińskiej – Ostrów Wielkopolski | Akusana"
 description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produktów według ich termiki i smaku, dieta dopasowana indywidualnie do każdej osoby."
 ---
@@ -9,7 +9,7 @@ description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produkt�
 
 Dietetyka według tradycyjnej medycyny chińskiej (TMC) jest jednym z jej podstawowych filarów, obok akupunktury i moksoterapii. Żywność postrzegana jest nie tylko jako źródło składników odżywczych, ale również jako czynnik wpływający na organizm poprzez swoją naturę termiczną i smak.
 
-Jej głównym celem jest wspieranie równowagi organizmu poprzez indywidualny dobór produktów, uwzględniający stan zdrowia, porę roku i styl życia. Zalecenia opierają się na prostych zasadach i wykorzystują powszechnie dostępne produkty.
+Dobierając produkty, biorę pod uwagę Twój styl życia, stan zdrowia i porę roku. W dietetyce według tradycyjnej medycyny chińskiej znaczenie mają również smak i tak zwana termika produktów.
 
 ## Termika produktów
 
@@ -19,6 +19,6 @@ Wyróżnia się produkty o naturze **gorącej**, **ciepłej**, **neutralnej**, *
 
 Każdy produkt ma też swój smak: **słodki**, **słony**, **kwaśny**, **gorzki** lub **ostry**. Według tej tradycji każdy smak działa na organizm inaczej, np. smak gorzki powoduje ruch energii w dół.
 
-## Jak wygląda dieta
+## Czy potrzebuję trudno dostępnych produktów?
 
-Dieta jest dopasowywana indywidualnie do każdej osoby i jest prosta w zastosowaniu. Nie wymaga egzotycznych przypraw ani trudno dostępnych produktów, a wybór produktów jest szeroki i opiera się na zaleceniach terapeuty.
+Nie. Zalecenia opieram na produktach, które łatwo kupić na co dzień.

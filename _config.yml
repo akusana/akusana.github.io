@@ -23,13 +23,13 @@ business:
   postal_code: "63-400"
   city: Ostrów Wielkopolski
   country: PL
-  place_note: <strong>Gabinet nr 7</strong> na 1. piętrze budynku <strong>Tatko</strong>, obok rentgena
+  place_note: <strong>Gabinet nr 7</strong> na 1. piętrze budynku <strong>Tatko</strong>, obok pracowni RTG
   latitude: 51.6438095
   longitude: 17.8299604
   map_url: https://www.google.com/maps/search/?api=1&query=Justyna+Paw%C5%82owska+Akupunktura&query_place_id=ChIJrWbRiPq1GkcR4J6dFcvKI7I
 
 menu:
-  - { title: O mnie,                       url: / }
+  - { title: Strona główna,                url: / }
   - { title: Tradycyjna medycyna chińska,  url: /tradycyjnamedycynachinska/ }
   - { title: Akupunktura,                  url: /akupunktura/ }
   - { title: Akupunktura kosmetologiczna,  url: /akupunktura-kosmetologiczna/ }
