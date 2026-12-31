@@ -2,7 +2,7 @@
 layout: page
 title: "Dietetyka"
 seo_title: "Dietetyka medycyny chińskiej – Ostrów Wielkopolski | Akusana"
-description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produktów według ich termiki i smaku, dieta dopasowana indywidualnie do pacjenta."
+description: "Dietetyka według tradycyjnej medycyny chińskiej: dobór produktów według ich termiki i smaku, dieta dopasowana indywidualnie do każdej osoby."
 ---
 
 <div class="float round">{% include picture.html name="dietetyka-pie" w="300" h="300" w2="600" alt="Imbir, jagody goji, zielone warzywa i czerwone suszone owoce" loading="eager" %}</div>

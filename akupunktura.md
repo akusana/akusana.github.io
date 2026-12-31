@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Akupunktura"
-seo_title: "Akupunktura w Ostrowie Wielkopolskim – czy boli? | Akusana"
+seo_title: "Akupunktura – jak wygląda zabieg i czy boli? | Akusana"
 description: "Akupunktura w Ostrowie Wielkopolskim: jak wygląda zabieg, ile trwa cykl leczenia i czy akupunktura boli. Igły sterylne, jednorazowego użytku."
 ---
 
@@ -9,13 +9,13 @@ description: "Akupunktura w Ostrowie Wielkopolskim: jak wygląda zabieg, ile trw
 
 Według tradycyjnej medycyny chińskiej ciało ludzkie posiada wyznaczone szlaki (meridiany), którymi krąży energia „Qi”. Harmonijny, stały i łagodny przepływ „Qi” przez meridiany oznacza zdrowie – rozumiane w medycynie chińskiej szeroko: jako zdrowe ciało, jasność umysłu, bogactwo i powodzenie. Natomiast symptomy choroby pojawiają się wtedy, gdy przepływ energii zostaje zakłócony.
 
-## Jak wygląda zabieg
+## Jak wygląda zabieg i czy akupunktura boli?
 
 Zabiegi akupunktury mają za zadanie przywrócić swobodny przepływ energii w organizmie, dodać energii do narządów, w których jej brakuje, i zredukować ją, gdy w jakimś miejscu jest jej za dużo. Akupunktura, choć kojarzy się z igłami, zazwyczaj nie jest zabiegiem bolesnym. Oczywiście odczucia podczas nakłuwania są kwestią bardzo indywidualną, ale generalnie akupunktura jest zabiegiem przyjemnym i relaksującym.
 
-Zabieg polega na nakłuwaniu i stymulacji odpowiednich punktów rozmieszczonych na ciele człowieka, takich punktów jest kilkaset. Najczęściej nakłuwane są punkty na rękach i nogach, są to tzw. punkty antyczne. Podczas jednego zabiegu nakłuwa się zazwyczaj kilka lub kilkanaście punktów. Igły do zabiegu są sterylne, jednorazowego użytku. Jeden cykl leczenia to zazwyczaj 10–12 zabiegów. W leczeniu poważniejszych schorzeń używa się większej liczby zabiegów. Jak przebiega pierwsza wizyta i jak się do niej przygotować, opisuję na stronie [Przed pierwszą wizytą](/przedwizyta/).
+Zabieg polega na nakłuwaniu i stymulacji odpowiednich punktów rozmieszczonych na ciele człowieka, takich punktów jest kilkaset. Najczęściej nakłuwane są punkty na rękach i nogach, są to tzw. punkty antyczne. Podczas jednego zabiegu nakłuwa się zazwyczaj kilka lub kilkanaście punktów. Igły do zabiegu są sterylne, jednorazowego użytku. Terapia to zazwyczaj 10–12 zabiegów. W leczeniu poważniejszych schorzeń używa się większej liczby zabiegów. Jak przebiega pierwsza wizyta i jak się do niej przygotować, opisuję na stronie [Przed pierwszą wizytą](/przedwizyta/).
 
-## Badania naukowe
+## Co mówią badania naukowe?
 
 Akupunktura bywa stosowana jako uzupełnienie konwencjonalnego leczenia, a jej skuteczność w niektórych dolegliwościach, np. w przewlekłym bólu, jest przedmiotem badań naukowych. Na temat akupunktury powstało już tysiące prac naukowych.
 

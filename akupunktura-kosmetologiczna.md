@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Akupunktura kosmetologiczna"
+title: "Akupunktura kosmetologiczna twarzy"
 seo_title: "Akupunktura twarzy – Ostrów Wielkopolski | Akusana"
 description: "Akupunktura kosmetologiczna twarzy w Ostrowie Wielkopolskim: jak przebiega kuracja, techniki nakłuwania i przeciwwskazania do zabiegu."
 ---
@@ -21,7 +21,7 @@ Igły są bardzo cienkie, dlatego zabieg zazwyczaj nie jest bolesny; w razie pot
 - **100 punktów piękności** – nakłuwanie biologicznie aktywnych punktów twarzy, które według tradycyjnej medycyny chińskiej wpływają także na ogólny stan zdrowia.
 - **Technika enterodermalna** – długie, cienkie igły wprowadzane poziomo w skórę; stosowana na twarzy, szyi, dekolcie, brzuchu i udach.
 
-## Na jakie efekty można liczyć
+## Jakich efektów oczekują osoby po kuracji
 
 - zmniejszenie widoczności zmarszczek
 - poprawa jędrności skóry i owalu twarzy

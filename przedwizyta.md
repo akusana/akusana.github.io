@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Przed pierwszą wizytą"
+title: "Pierwsza wizyta: jak się przygotować"
 seo_title: "Pierwsza wizyta u akupunkturzysty – jak się przygotować?"
 description: "Jak przygotować się do pierwszej wizyty w gabinecie akupunktury: przebieg wizyty i praktyczne wskazówki przed zabiegiem."
 ---
@@ -9,7 +9,7 @@ description: "Jak przygotować się do pierwszej wizyty w gabinecie akupunktury:
 
 Jesteś umówiony/a na pierwszą wizytę? Oto kilka wskazówek, jak się do niej przygotować i czego się spodziewać.
 
-## Jak przebiega wizyta
+## Jak przebiega pierwsza wizyta
 
 Wizyta rozpoczyna się od badania pulsu, następnie przeprowadzany jest długi, wnikliwy wywiad. Po wywiadzie dokonywane są oględziny języka, a czasem jeszcze raz badany jest puls. W oparciu o puls, wygląd języka i wywiad stawiana jest diagnoza, a następnie, w zależności od niej, przeprowadzany jest odpowiednio dobrany zabieg z zakresu medycyny chińskiej (akupunktura, moksoterapia, bańki, masaż). Otrzymujesz także wskazówki dietetyczne.
 
