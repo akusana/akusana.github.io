@@ -11,7 +11,7 @@ Akupunktura kosmetologiczna to metoda wspierania urody i zdrowia skóry twarzy, 
 
 ## Jak przebiega kuracja
 
-Zabieg jest przeznaczony dla kobiet i mężczyzn. Kuracja zaczyna się od szczegółowego wywiadu i rozpoznania twarzy. Jedna kuracja to zazwyczaj 7–10 zabiegów, a tempo efektów zależy od wieku, hormonów, stylu życia i typu skóry.
+Zabieg jest przeznaczony dla kobiet i mężczyzn. Kuracja zaczyna się od szczegółowego wywiadu i oceny stanu skóry twarzy. Jedna kuracja to zazwyczaj 7–10 zabiegów, a tempo efektów zależy od wieku, hormonów, stylu życia i typu skóry.
 
 Igły są bardzo cienkie, dlatego zabieg zazwyczaj nie jest bolesny; w razie potrzeby stosuje się krem znieczulający. Możliwe są drobne działania niepożądane, takie jak siniak, zaczerwienienie lub ból w miejscu wkłucia, a rzadziej reakcja uczuleniowa lub zakażenie.
 
@@ -25,7 +25,7 @@ Igły są bardzo cienkie, dlatego zabieg zazwyczaj nie jest bolesny; w razie pot
 
 - zmniejszenie widoczności zmarszczek
 - poprawa jędrności skóry i owalu twarzy
-- zmniejszenie obrzmień i opuchnięć pod oczami
+- zmniejszenie obrzęków pod oczami
 - poprawa kolorytu cery
 - zmniejszenie widoczności blizn
 
@@ -35,7 +35,7 @@ Igły są bardzo cienkie, dlatego zabieg zazwyczaj nie jest bolesny; w razie pot
 - częste lub nieuregulowane zaburzenia rytmu serca
 - choroby onkologiczne w okresach chemioterapii lub radioterapii
 - padaczka
-- choroby związane z niekrzepnięciem krwi, np. hemofilia, lub przyjmowanie leków przeciwzakrzepowych
+- zaburzenia krzepnięcia krwi, np. hemofilia, lub przyjmowanie leków przeciwzakrzepowych
 - patologiczna kruchość naczyń krwionośnych, zaawansowana miażdżyca, skłonność do zakrzepów
 - ciąża
 - ropne zapalenia skóry

@@ -9,7 +9,7 @@ layout: default
   {%- unless page.cta == false %}
   <aside class="next-step" aria-label="Umów wizytę">
     <p class="btn-row">
-      <a class="btn btn-primary" href="tel:{{ site.business.phone }}">Umów wizytę: {{ site.business.phone_display }}</a>
+      <a class="btn btn-primary" href="tel:{{ site.business.phone }}">Zadzwoń i umów wizytę: {{ site.business.phone_display | replace: ' ', '&nbsp;' }}</a>
       {%- if page.url != '/przedwizyta/' %}
       <a class="btn btn-ghost" href="/przedwizyta/">Jak przygotować się do wizyty</a>
       {%- endif %}

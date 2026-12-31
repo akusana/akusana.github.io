@@ -15,4 +15,4 @@ Według tradycyjnej medycyny chińskiej ogrzewanie odpowiednich punktów pomaga 
 
 ## Bezpieczeństwo i przeciwwskazania
 
-Moksa ma szerokie zastosowanie, ale nie jest panaceum i nie każdy może z niej korzystać. Ponieważ zabieg wiąże się z gorącem i dymem, istnieje ryzyko oparzenia; przeciwwskazania omawiam z Tobą przed zabiegiem.
+Nie każdy może korzystać z moksoterapii. Ponieważ zabieg wiąże się z gorącem i dymem, istnieje ryzyko oparzenia; przeciwwskazania omawiam z Tobą przed zabiegiem.
