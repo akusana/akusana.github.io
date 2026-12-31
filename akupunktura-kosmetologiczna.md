@@ -21,7 +21,7 @@ Igły są bardzo cienkie, dlatego zabieg zazwyczaj nie jest bolesny; w razie pot
 - **100 punktów piękności** – nakłuwanie biologicznie aktywnych punktów twarzy, które według tradycyjnej medycyny chińskiej wpływają także na ogólny stan zdrowia.
 - **Technika enterodermalna** – długie, cienkie igły wprowadzane poziomo w skórę; stosowana na twarzy, szyi, dekolcie, brzuchu i udach.
 
-## Jakich efektów oczekują osoby po kuracji
+## Cele zabiegów
 
 - zmniejszenie widoczności zmarszczek
 - poprawa jędrności skóry i owalu twarzy

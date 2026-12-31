@@ -7,7 +7,7 @@ description: "Jak przygotować się do pierwszej wizyty w gabinecie akupunktury:
 
 <div class="float round">{% include picture.html name="przedwizyta-notes" w="300" h="300" w2="600" alt="Notes, kubek z ołówkami i długopisami na biurku" loading="eager" %}</div>
 
-Jesteś umówiony/a na pierwszą wizytę? Oto kilka wskazówek, jak się do niej przygotować i czego się spodziewać.
+Na pierwszą wizytę zarezerwuj co najmniej godzinę. Oto kilka wskazówek, jak się do niej przygotować i czego się spodziewać.
 
 ## Jak przebiega pierwsza wizyta
 
@@ -24,5 +24,4 @@ Aby wizyta przebiegła sprawnie i przyjemnie, warto zastosować się do poniższ
 - Przed wizytą nie bierz długiej gorącej kąpieli.
 - Nie przybiegaj na wizytę w ostatniej chwili, zmęczony/a i zdyszany/a.
 - Ubierz się wygodnie.
-- Zarezerwuj na pierwszą wizytę co najmniej godzinę.
 - Po wizycie nie planuj wyczerpujących zajęć, np. sportu. O ile to możliwe, zaplanuj relaks i odpoczynek.
