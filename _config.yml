@@ -20,13 +20,13 @@ business:
   phone: "+48609262828"
   phone_display: "609 26 28 28"
   street: ul. Księdza W. Śmigielskiego 20
-  postal_code: "63-410"
+  postal_code: "63-400"
   city: Ostrów Wielkopolski
   country: PL
   place_note: <strong>Gabinet nr 7</strong> na 1. piętrze budynku <strong>Tatko</strong>, obok rentgena
   latitude: 51.6438095
   longitude: 17.8299604
-  map_url: https://www.google.com/maps/search/?api=1&query=Ksi%C4%99dza+W.+%C5%9Amigielskiego+20%2C+63-410+Ostr%C3%B3w+Wielkopolski
+  map_url: https://www.google.com/maps/search/?api=1&query=Ksi%C4%99dza+W.+%C5%9Amigielskiego+20%2C+63-400+Ostr%C3%B3w+Wielkopolski
 
 menu:
   - { title: O mnie,                       url: / }
