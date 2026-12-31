@@ -15,7 +15,7 @@ Medycyna zachodnia, niezastąpiona w stanach nagłych i w ciężkich chorobach, 
 
 W medycynie chińskiej ten sam objaw można interpretować na różne sposoby. Na przykład bezsenność może być opisywana jako związana z niedoborem krwi, nadmiarem emocji w sercu albo napięciem w wątrobie (tzw. zastojem qi wątroby). Są to pojęcia tradycyjnej medycyny chińskiej, a nie rozpoznania lekarskie. Dlatego każda terapia dobierana jest bardzo indywidualnie.
 
-Aby móc zastosować akupunkturę, moksoterapię, bańki czy żywienie terapeutyczne w przypadku konkretnych schorzeń, niezbędna jest właściwa diagnoza, która opiera się na obserwacji, badaniu pulsu i języka oraz na szczegółowym wywiadzie, w którym pytania dotyczą wielu sfer życia, m.in.: dolegliwości, nawyków żywieniowych, stylu życia, doświadczanych emocji itp. Kluczem jest odnalezienie korzenia choroby, czyli jej pierwotnej, czasami bardzo głęboko ukrytej przyczyny, i dobranie terapii tak, aby przywrócić równowagę organizmu i zapobiegać nawrotom dolegliwości.
+Konsultacja opiera się na obserwacji, badaniu pulsu i języka oraz na szczegółowym wywiadzie. Pytam między innymi o dolegliwości, nawyki żywieniowe, styl życia i emocje. Na tej podstawie omawiamy, jaka terapia może być pomocna.
 
 ## Profilaktyka w medycynie chińskiej
 
