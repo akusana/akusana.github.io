@@ -15,7 +15,7 @@ Medycyna zachodnia, niezastąpiona w stanach nagłych i w ciężkich chorobach, 
 
 W medycynie chińskiej jedna choroba może mieć wiele przyczyn (korzeni), czyli ten sam objaw może mieć bardzo różne przyczyny w zależności od osoby, np. bezsenność u jednej osoby może być związana z niedoborem krwi, u kolejnej z nadmiarem emocji w sercu, a u jeszcze innej z napięciem w wątrobie, czyli tzw. zastojem qi wątroby. Dlatego każda terapia dobierana jest bardzo indywidualnie.
 
-Aby móc zastosować akupunkturę, moksoterapię, leczenie bańkami czy żywienie terapeutyczne w leczeniu konkretnych schorzeń, niezbędna jest właściwa diagnoza, która opiera się na obserwacji, badaniu pulsu i języka oraz na szczegółowym wywiadzie, w którym pytania dotyczą wielu sfer życia, m.in.: dolegliwości, nawyków żywieniowych, stylu życia, doświadczanych emocji itp. Kluczem jest odnalezienie korzenia choroby, czyli jej pierwotnej, czasami bardzo głęboko ukrytej przyczyny, i dobranie terapii tak, aby przywrócić równowagę organizmu i zapobiegać nawrotom dolegliwości.
+Aby móc zastosować akupunkturę, moksoterapię, bańki czy żywienie terapeutyczne w przpadku konkretnych schorzeń, niezbędna jest właściwa diagnoza, która opiera się na obserwacji, badaniu pulsu i języka oraz na szczegółowym wywiadzie, w którym pytania dotyczą wielu sfer życia, m.in.: dolegliwości, nawyków żywieniowych, stylu życia, doświadczanych emocji itp. Kluczem jest odnalezienie korzenia choroby, czyli jej pierwotnej, czasami bardzo głęboko ukrytej przyczyny, i dobranie terapii tak, aby przywrócić równowagę organizmu i zapobiegać nawrotom dolegliwości.
 
 ## Profilaktyka
 
