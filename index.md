@@ -11,7 +11,7 @@ Moja przygoda z medycyną chińską rozpoczęła się w 2015 roku. Wtedy rozpocz
 
 Od tamtej pory nauka TMC stała się moją pasją oraz fantastyczną i niekończącą się przygodą.
 
-Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfakcję. Czasami wystarczy zrobić niewiele, by zauważalnie poprawić codzienne życie osoby, która do mnie przychodzi. Terapia nie zastępuje leczenia lekarskiego, ale może je wspierać: łagodzić ból, poprawiać samopoczucie i kondycję psychiczną, co wielokrotnie okazuje się ważne w drodze do zdrowia.
+Praca z ludźmi i możliwość pomagania im daje mi ogromną radość i satysfakcję. Czasami wystarczy zrobić niewiele, by zauważalnie poprawić codzienne życie osoby, która do mnie przychodzi. Terapia nie zastępuje leczenia konwencjonalnego, ale może je wspierać: łagodzić ból, poprawiać samopoczucie i kondycję psychiczną, co wielokrotnie okazuje się ważne w drodze do zdrowia.
 
 > "Kiedy serce wolne jest od trosk, ciało może wszystko" **Sun Simiao**
 
